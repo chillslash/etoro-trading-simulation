@@ -1,4 +1,4 @@
-# eToro Trading Automation (personal notes)
+# eToro Trading Automation (2021)
 
 A small collection of personal Selenium/undetected_chromedriver scripts for experimenting with automating interactions on the eToro web platform, focused on monitoring and placing simulated EURUSD trades using simple peak/dip heuristics.
 
